@@ -1,0 +1,8 @@
+SpeechRecognition==3.10.4
+pyttsx3==2.90
+pyautogui==0.9.54
+psutil==5.9.8
+pygetwindow==0.0.9
+pytesseract==0.3.10
+Pillow==10.3.0
+pywin32==306
