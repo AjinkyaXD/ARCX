@@ -1,0 +1,121 @@
+2026-05-09 15:21:16 [INFO] comtypes.client._code_cache: Could not import comtypes.gen, trying to create it.
+2026-05-09 15:21:16 [INFO] comtypes.client._code_cache: Created comtypes.gen directory: 'C:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen'
+2026-05-09 15:21:16 [INFO] comtypes.client._code_cache: Writing __init__.py file: 'C:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen\__init__.py'
+2026-05-09 15:21:16 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen'
+2026-05-09 15:21:16 [INFO] comtypes.client._generate: Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-05-09 15:21:16 [INFO] comtypes.client._generate: # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-05-09 15:21:16 [INFO] comtypes.client._generate: # Generating comtypes.gen.SpeechLib
+2026-05-09 15:21:16 [INFO] comtypes.client._generate: Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-05-09 15:21:16 [INFO] comtypes.client._generate: # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-05-09 15:21:16 [INFO] comtypes.client._generate: # Generating comtypes.gen.stdole
+2026-05-09 15:21:17 [INFO] voice.speaker: TTS engine ready.
+2026-05-09 15:25:24 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\Ajink\\Nonsense\\ARCX\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-09 15:25:24 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen'
+2026-05-09 15:25:24 [INFO] voice.speaker: TTS engine ready.
+2026-05-09 15:25:54 [INFO] voice.listener: Heard: 'arcs'
+2026-05-09 15:25:54 [INFO] voice.wake_word: Wake word detected in: 'arcs'
+2026-05-09 15:26:02 [INFO] voice.listener: Heard: 'open chrome'
+2026-05-09 15:26:03 [ERROR] core.context_detector: OCR failed: tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-05-09 15:26:03 [INFO] ai.intent_engine: Intent: Intent='open_app'  conf=0.95  params={'app_name': 'chrome'}
+2026-05-09 15:26:03 [INFO] commands.executor: Executed 'open_app' → 'Opening chrome.'
+2026-05-09 15:26:14 [INFO] voice.listener: Heard: 'what is on my screen'
+2026-05-09 15:38:25 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\Ajink\\Nonsense\\ARCX\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-09 15:38:25 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen'
+2026-05-09 15:38:25 [INFO] voice.speaker: TTS engine ready.
+2026-05-09 15:39:08 [INFO] voice.listener: Heard: 'amar'
+2026-05-09 15:39:34 [INFO] voice.listener: Heard: 'rc'
+2026-05-09 15:39:41 [INFO] voice.listener: Heard: 'arc'
+2026-05-09 15:39:41 [INFO] voice.wake_word: Wake word detected in: 'arc'
+2026-05-09 15:39:52 [INFO] voice.listener: Heard: 'which android open'
+2026-05-09 15:39:54 [INFO] ai.router: Returning rule fallback for: 'which android open'
+2026-05-09 15:39:54 [INFO] commands.executor: Unknown intent: 'which android open'
+2026-05-09 15:40:08 [INFO] voice.listener: Heard: 'python tutorial'
+2026-05-09 15:40:10 [INFO] ai.router: Returning rule fallback for: 'python tutorial'
+2026-05-09 15:40:10 [INFO] commands.executor: Unknown intent: 'python tutorial'
+2026-05-09 15:40:26 [INFO] voice.listener: Heard: 'search for python tutorial'
+2026-05-09 15:40:27 [INFO] ai.intent_engine: Intent: Intent='search_web'  conf=0.90  params={'query': 'python tutorial'}
+2026-05-09 15:40:27 [INFO] commands.executor: Executed 'search_web' → 'Searching Google for: python tutorial.'
+2026-05-09 15:40:43 [INFO] voice.listener: Heard: 'good bye'
+2026-05-09 15:40:44 [INFO] ai.intent_engine: Intent: Intent='stop'  conf=0.98  params={}
+2026-05-09 15:40:44 [INFO] commands.executor: Executed 'stop' → '__EXIT__'
+2026-05-09 16:19:15 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'c:\\Users\\Ajink\\Nonsense\\ARCX\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-09 16:19:15 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'c:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen'
+2026-05-09 16:19:15 [INFO] voice.speaker: TTS engine ready.
+2026-05-09 16:19:20 [INFO] voice.wake_listener: Phonetic fallback engine started. Hints: {'hey travis', 'hey jarvis', 'hey davis', 'a jarvis'}
+2026-05-09 16:19:20 [INFO] voice.wake_listener: Using phonetic fallback engine.
+2026-05-09 16:19:27 [INFO] voice.wake_listener: Phonetic wake word detected: 'hey jarvis' in 'hey jarvis'
+2026-05-09 16:19:38 [INFO] voice.listener: Heard: 'what is integration of x'
+2026-05-09 16:19:40 [INFO] ai.router: Escalating to Ollama HEAVY (llama3.2:1b): 'what is integration of x'
+2026-05-09 16:19:47 [INFO] httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-09 16:19:47 [INFO] commands.executor: Executed 'what_app' → 'Active app is VS Code. Window: main.py - ARCX - Visual Studio Code.'
+2026-05-09 16:20:03 [INFO] voice.listener: Heard: 'what is integration of x'
+2026-05-09 16:20:04 [INFO] ai.router: Escalating to Ollama HEAVY (llama3.2:1b): 'what is integration of x'
+2026-05-09 16:20:06 [INFO] httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-09 16:20:06 [INFO] commands.executor: Executed 'what_app' → 'Active app is VS Code. Window: main.py - ARCX - Visual Studio Code.'
+2026-05-09 16:21:37 [INFO] voice.listener: Heard: 'goodbye'
+2026-05-09 16:21:38 [INFO] ai.intent_engine: Intent: Intent='stop'  conf=0.98  params={}
+2026-05-09 16:21:38 [INFO] commands.executor: Executed 'stop' → '__EXIT__'
+2026-05-09 22:50:06 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\Ajink\\Nonsense\\ARCX\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-09 22:50:06 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen'
+2026-05-09 22:50:06 [INFO] voice.speaker: TTS engine ready.
+2026-05-09 22:50:10 [INFO] voice.wake_listener: Phonetic fallback engine started. Hints: {'hey davis', 'a jarvis', 'hey travis', 'hey jarvis'}
+2026-05-09 22:50:10 [INFO] voice.wake_listener: Using phonetic fallback engine.
+2026-05-09 22:50:17 [INFO] voice.wake_listener: Phonetic wake word detected: 'hey jarvis' in 'hey jarvis'
+2026-05-09 22:50:25 [INFO] voice.listener: Heard: 'what is the integration of x'
+2026-05-09 22:50:26 [INFO] ai.intent_engine: Intent: Intent='what_is_query'  conf=0.40  params={}
+2026-05-09 22:50:26 [INFO] ai.router: Escalating to Ollama LIGHT (llama3.2:1b): 'what is the integration of x'
+2026-05-09 22:50:33 [INFO] httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-09 22:50:33 [INFO] commands.executor: Executed 'what_app' → 'Active app is VS Code. Window: main.py - ARCX - Visual Studio Code.'
+2026-05-09 22:51:20 [INFO] voice.listener: Heard: 'open chrome'
+2026-05-09 22:51:21 [INFO] ai.intent_engine: Intent: Intent='open_app'  conf=0.95  params={'app_name': 'chrome'}
+2026-05-09 22:51:21 [INFO] commands.executor: Executed 'open_app' → 'Opening chrome.'
+2026-05-09 22:53:02 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\Ajink\\Nonsense\\ARCX\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-09 22:53:02 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen'
+2026-05-09 22:53:02 [INFO] voice.speaker: TTS engine ready.
+2026-05-09 22:53:07 [INFO] voice.wake_listener: Phonetic fallback engine started. Hints: {'a jarvis', 'hey jarvis', 'hey travis', 'hey davis'}
+2026-05-09 22:53:07 [INFO] voice.wake_listener: Using phonetic fallback engine.
+2026-05-09 22:53:11 [INFO] voice.wake_listener: Phonetic wake word detected: 'hey jarvis' in 'hey jarvis'
+2026-05-09 22:53:18 [INFO] voice.listener: Heard: 'what is the integration of x'
+2026-05-09 22:53:20 [INFO] ai.intent_engine: Intent: Intent='what_is_query'  conf=0.40  params={}
+2026-05-09 22:53:20 [INFO] ai.router: Escalating to Ollama LIGHT (llama3.2:1b): 'what is the integration of x'
+2026-05-09 22:53:22 [INFO] httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-09 22:53:22 [INFO] commands.executor: Executed 'what_app' → 'Active app is VS Code. Window: main.py - ARCX - Visual Studio Code.'
+2026-05-09 22:53:41 [INFO] voice.listener: Heard: 'goodbye'
+2026-05-09 22:53:42 [INFO] ai.intent_engine: Intent: Intent='stop'  conf=0.98  params={}
+2026-05-09 22:53:42 [INFO] commands.executor: Executed 'stop' → '__EXIT__'
+2026-05-09 23:09:27 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\Ajink\\Nonsense\\ARCX\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-09 23:09:27 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen'
+2026-05-09 23:09:27 [INFO] voice.speaker: TTS engine ready.
+2026-05-09 23:09:32 [INFO] voice.wake_listener: Phonetic fallback engine started. Hints: {'hey travis', 'a jarvis', 'hey davis', 'hey jarvis'}
+2026-05-09 23:09:32 [INFO] voice.wake_listener: Using phonetic fallback engine.
+2026-05-09 23:09:42 [INFO] voice.wake_listener: Phonetic wake word detected: 'hey jarvis' in 'hey jarvis'
+2026-05-09 23:09:50 [INFO] voice.listener: Heard: 'what is the integration of x'
+2026-05-09 23:09:52 [INFO] ai.intent_engine: Intent: Intent='what_is_query'  conf=0.40  params={}
+2026-05-09 23:09:52 [INFO] ai.router: Mode=conversation  reason='hard conversation signal'  text='what is the integration of x'
+2026-05-09 23:10:26 [ERROR] ai.conversation: Ollama chat error: timed out
+2026-05-09 23:10:26 [INFO] ai.conversation: Conversation via fallback (no AI backend available).
+2026-05-09 23:10:26 [INFO] ai.router: Conversation via fallback
+2026-05-09 23:11:38 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\Ajink\\Nonsense\\ARCX\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-09 23:11:38 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen'
+2026-05-09 23:11:38 [INFO] voice.speaker: TTS engine ready.
+2026-05-09 23:11:43 [INFO] voice.wake_listener: Phonetic fallback engine started. Hints: {'a jarvis', 'hey davis', 'hey travis', 'hey jarvis'}
+2026-05-09 23:11:43 [INFO] voice.wake_listener: Using phonetic fallback engine.
+2026-05-09 23:11:53 [INFO] voice.wake_listener: Phonetic wake word detected: 'hey jarvis' in 'hey jarvis'
+2026-05-09 23:12:02 [INFO] voice.listener: Heard: 'what is the integration of x'
+2026-05-09 23:12:03 [INFO] ai.intent_engine: Intent: Intent='what_is_query'  conf=0.40  params={}
+2026-05-09 23:12:03 [INFO] ai.router: Mode=conversation  reason='hard conversation signal'  text='what is the integration of x'
+2026-05-09 23:12:34 [ERROR] ai.conversation: Ollama chat error: timed out
+2026-05-09 23:12:34 [INFO] ai.conversation: Conversation via fallback (no AI backend available).
+2026-05-09 23:12:34 [INFO] ai.router: Conversation via fallback
+2026-05-09 23:16:20 [INFO] comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\Ajink\\Nonsense\\ARCX\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-09 23:16:20 [INFO] comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\Ajink\Nonsense\ARCX\venv\Lib\site-packages\comtypes\gen'
+2026-05-09 23:16:20 [INFO] voice.speaker: TTS engine ready.
+2026-05-09 23:16:25 [INFO] voice.wake_listener: Phonetic fallback engine started. Hints: {'hey jarvis', 'hey travis', 'a jarvis', 'hey davis'}
+2026-05-09 23:16:25 [INFO] voice.wake_listener: Using phonetic fallback engine.
+2026-05-09 23:16:33 [INFO] voice.wake_listener: Phonetic wake word detected: 'hey jarvis' in 'hey jarvis'
+2026-05-09 23:16:42 [INFO] voice.listener: Heard: 'what is the integration of x'
+2026-05-09 23:16:43 [INFO] ai.intent_engine: Intent: Intent='what_is_query'  conf=0.40  params={}
+2026-05-09 23:16:43 [INFO] ai.router: Mode=conversation  reason='hard conversation signal'  text='what is the integration of x'
+2026-05-09 23:17:13 [ERROR] ai.conversation: Ollama chat error: timed out
+2026-05-09 23:17:13 [INFO] ai.conversation: Conversation via fallback (no AI backend available).
+2026-05-09 23:17:13 [INFO] ai.router: Conversation via fallback

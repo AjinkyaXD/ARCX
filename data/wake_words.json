@@ -1,0 +1,55 @@
+{
+  "_comment": "ARCX Wake Word Configuration",
+  "_how_to_use": [
+    "enabled: true/false toggles each word without deleting it",
+    "model: filename of the .tflite model inside openwakeword's model folder",
+    "threshold: 0.0-1.0 — higher = less sensitive, fewer false triggers",
+    "phonetic_hints: what STT hears when you say this word (for fallback mode)",
+    "For built-in OpenWakeWord models, see: https://github.com/dscripka/openWakeWord#pre-trained-models"
+  ],
+
+  "wake_words": [
+    {
+      "name": "hey_jarvis",
+      "display": "Hey Jarvis",
+      "enabled": true,
+      "model": "hey_jarvis",
+      "threshold": 0.5,
+      "phonetic_hints": ["hey jarvis", "hey davis", "hey travis", "a jarvis"]
+    },
+    {
+      "name": "alexa",
+      "display": "Alexa",
+      "enabled": false,
+      "model": "alexa",
+      "threshold": 0.6,
+      "phonetic_hints": ["alexa", "alexia", "a lexer"]
+    },
+    {
+      "name": "hey_mycroft",
+      "display": "Hey Mycroft",
+      "enabled": false,
+      "model": "hey_mycroft",
+      "threshold": 0.5,
+      "phonetic_hints": ["hey mycroft", "hey microsoft", "a mycroft"]
+    },
+    {
+      "name": "arc",
+      "display": "Arc",
+      "enabled": false,
+      "model": null,
+      "threshold": 0.5,
+      "phonetic_hints": ["arc", "ark", "arq", "arch", "are"],
+      "_note": "No OWW model for 'arc' — uses phonetic fallback mode only"
+    }
+  ],
+
+  "settings": {
+    "detection_cooldown_seconds": 2.0,
+    "audio_chunk_ms": 80,
+    "sample_rate": 16000,
+    "channels": 1,
+    "fallback_to_phonetic": true,
+    "_fallback_note": "If OpenWakeWord is not installed, automatically falls back to phonetic STT matching"
+  }
+}
